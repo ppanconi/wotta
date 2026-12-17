@@ -7,7 +7,7 @@ xcrun --sdk watchsimulator --show-sdk-version
 xcrun --sdk watchos --show-sdk-version
 command -v xcodegen >/dev/null || { echo "Serve XcodeGen. Con Homebrew usa brew install xcodegen"; exit 1; }
 if [ "${1:-}" = "--bundled" ]; then
-    test -f generated/engine.c && test -f generated/zig.h || { echo "Usa lo ZIP completo o rigenera con Zig."; exit 1; }
+    test -f generated/aarch64-watchos.inc && test -f generated/engine.c && test -f generated/zig.h || { echo "Usa lo ZIP completo o rigenera con Zig."; exit 1; }
     xcodegen generate
 else
     zig test core/engine.zig

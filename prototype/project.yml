@@ -6,7 +6,7 @@ targets:
     deploymentTarget: "10.0"
     sources:
       - path: Watch/App.swift
-      - path: generated/engine.c
+      - path: core/watch.c
     settings:
       PRODUCT_BUNDLE_IDENTIFIER: it.wotta.prototype.watch
       SWIFT_VERSION: "5.0"
