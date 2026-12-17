@@ -1,0 +1,3 @@
+generated/
+*.xcodeproj/
+.zig-cache/

@@ -1,0 +1,22 @@
+name: Wotta
+targets:
+  WottaWatch:
+    type: application
+    platform: watchOS
+    deploymentTarget: "10.0"
+    sources:
+      - path: Watch/App.swift
+      - path: generated/engine.c
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: it.wotta.prototype.watch
+      SWIFT_VERSION: "5.0"
+      SWIFT_OBJC_BRIDGING_HEADER: core/include/wotta.h
+      CODE_SIGN_ENTITLEMENTS: Watch/Wotta.entitlements
+      INFOPLIST_FILE: Watch/Info.plist
+      TARGETED_DEVICE_FAMILY: "4"
+      GENERATE_INFOPLIST_FILE: YES
+schemes:
+  WottaWatch:
+    build:
+      targets:
+        WottaWatch: all
